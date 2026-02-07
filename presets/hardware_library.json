@@ -1,0 +1,101 @@
+{
+  "version": "1.0",
+  "description": "Standard thread specifications for FreeCAD OnShape Helpers",
+  "units": {
+    "diameter": "mm",
+    "pitch": "mm"
+  },
+  "threads": {
+    "UNC": {
+      "description": "Unified National Coarse",
+      "specs": {
+        "#2-56": {"major_dia": 2.184, "pitch": 0.453, "minor_dia": 1.628, "tap_drill": 1.85},
+        "#4-40": {"major_dia": 2.845, "pitch": 0.635, "minor_dia": 2.157, "tap_drill": 2.35},
+        "#6-32": {"major_dia": 3.505, "pitch": 0.794, "minor_dia": 2.642, "tap_drill": 2.85},
+        "#8-32": {"major_dia": 4.166, "pitch": 0.794, "minor_dia": 3.302, "tap_drill": 3.50},
+        "#10-24": {"major_dia": 4.826, "pitch": 1.058, "minor_dia": 3.683, "tap_drill": 3.90},
+        "1/4-20": {"major_dia": 6.350, "pitch": 1.270, "minor_dia": 4.976, "tap_drill": 5.10},
+        "5/16-18": {"major_dia": 7.938, "pitch": 1.411, "minor_dia": 6.401, "tap_drill": 6.60},
+        "3/8-16": {"major_dia": 9.525, "pitch": 1.588, "minor_dia": 7.798, "tap_drill": 8.00},
+        "7/16-14": {"major_dia": 11.112, "pitch": 1.814, "minor_dia": 9.144, "tap_drill": 9.40},
+        "1/2-13": {"major_dia": 12.700, "pitch": 1.954, "minor_dia": 10.592, "tap_drill": 10.80}
+      }
+    },
+    "UNF": {
+      "description": "Unified National Fine",
+      "specs": {
+        "#2-64": {"major_dia": 2.184, "pitch": 0.397, "minor_dia": 1.693, "tap_drill": 1.90},
+        "#4-48": {"major_dia": 2.845, "pitch": 0.529, "minor_dia": 2.235, "tap_drill": 2.40},
+        "#6-40": {"major_dia": 3.505, "pitch": 0.635, "minor_dia": 2.817, "tap_drill": 2.95},
+        "#8-36": {"major_dia": 4.166, "pitch": 0.706, "minor_dia": 3.404, "tap_drill": 3.50},
+        "#10-32": {"major_dia": 4.826, "pitch": 0.794, "minor_dia": 3.962, "tap_drill": 4.10},
+        "1/4-28": {"major_dia": 6.350, "pitch": 0.907, "minor_dia": 5.334, "tap_drill": 5.50},
+        "5/16-24": {"major_dia": 7.938, "pitch": 1.058, "minor_dia": 6.795, "tap_drill": 6.90},
+        "3/8-24": {"major_dia": 9.525, "pitch": 1.058, "minor_dia": 8.382, "tap_drill": 8.50},
+        "7/16-20": {"major_dia": 11.112, "pitch": 1.270, "minor_dia": 9.738, "tap_drill": 9.90},
+        "1/2-20": {"major_dia": 12.700, "pitch": 1.270, "minor_dia": 11.326, "tap_drill": 11.50}
+      }
+    },
+    "ISO_Metric": {
+      "description": "ISO Metric Coarse",
+      "specs": {
+        "M2": {"major_dia": 2.0, "pitch": 0.40, "minor_dia": 1.509, "tap_drill": 1.60},
+        "M2.5": {"major_dia": 2.5, "pitch": 0.45, "minor_dia": 1.948, "tap_drill": 2.05},
+        "M3": {"major_dia": 3.0, "pitch": 0.50, "minor_dia": 2.387, "tap_drill": 2.50},
+        "M4": {"major_dia": 4.0, "pitch": 0.70, "minor_dia": 3.141, "tap_drill": 3.30},
+        "M5": {"major_dia": 5.0, "pitch": 0.80, "minor_dia": 4.019, "tap_drill": 4.20},
+        "M6": {"major_dia": 6.0, "pitch": 1.00, "minor_dia": 4.773, "tap_drill": 5.00},
+        "M8": {"major_dia": 8.0, "pitch": 1.25, "minor_dia": 6.466, "tap_drill": 6.80},
+        "M10": {"major_dia": 10.0, "pitch": 1.50, "minor_dia": 8.160, "tap_drill": 8.50},
+        "M12": {"major_dia": 12.0, "pitch": 1.75, "minor_dia": 9.853, "tap_drill": 10.20}
+      }
+    },
+    "ISO_Metric_Fine": {
+      "description": "ISO Metric Fine",
+      "specs": {
+        "M3x0.35": {"major_dia": 3.0, "pitch": 0.35, "minor_dia": 2.560, "tap_drill": 2.65},
+        "M4x0.5": {"major_dia": 4.0, "pitch": 0.50, "minor_dia": 3.387, "tap_drill": 3.50},
+        "M5x0.5": {"major_dia": 5.0, "pitch": 0.50, "minor_dia": 4.387, "tap_drill": 4.50},
+        "M6x0.75": {"major_dia": 6.0, "pitch": 0.75, "minor_dia": 5.080, "tap_drill": 5.25},
+        "M8x1.0": {"major_dia": 8.0, "pitch": 1.00, "minor_dia": 6.773, "tap_drill": 7.00},
+        "M10x1.0": {"major_dia": 10.0, "pitch": 1.00, "minor_dia": 8.773, "tap_drill": 9.00},
+        "M10x1.25": {"major_dia": 10.0, "pitch": 1.25, "minor_dia": 8.466, "tap_drill": 8.80},
+        "M12x1.25": {"major_dia": 12.0, "pitch": 1.25, "minor_dia": 10.466, "tap_drill": 10.80},
+        "M12x1.5": {"major_dia": 12.0, "pitch": 1.50, "minor_dia": 10.160, "tap_drill": 10.50}
+      }
+    }
+  },
+  "oring_grooves": {
+    "description": "Standard O-ring groove dimensions per AS568/ISO 3601",
+    "units": {"all": "mm"},
+    "cross_sections": {
+      "1.0": {"groove_width": 1.4, "groove_depth": 0.75, "gland_id_clearance": 0.1},
+      "1.5": {"groove_width": 2.0, "groove_depth": 1.15, "gland_id_clearance": 0.15},
+      "1.78": {"groove_width": 2.4, "groove_depth": 1.35, "gland_id_clearance": 0.15},
+      "2.0": {"groove_width": 2.7, "groove_depth": 1.50, "gland_id_clearance": 0.2},
+      "2.62": {"groove_width": 3.5, "groove_depth": 2.00, "gland_id_clearance": 0.25},
+      "3.0": {"groove_width": 4.0, "groove_depth": 2.30, "gland_id_clearance": 0.3},
+      "3.53": {"groove_width": 4.7, "groove_depth": 2.70, "gland_id_clearance": 0.35}
+    }
+  },
+  "clearance_holes": {
+    "description": "Standard clearance hole sizes",
+    "M2": {"close": 2.2, "normal": 2.4, "loose": 2.6},
+    "M2.5": {"close": 2.7, "normal": 2.9, "loose": 3.1},
+    "M3": {"close": 3.2, "normal": 3.4, "loose": 3.6},
+    "M4": {"close": 4.3, "normal": 4.5, "loose": 4.8},
+    "M5": {"close": 5.3, "normal": 5.5, "loose": 5.8},
+    "M6": {"close": 6.4, "normal": 6.6, "loose": 7.0},
+    "M8": {"close": 8.4, "normal": 9.0, "loose": 10.0}
+  },
+  "snap_fit": {
+    "description": "Cantilever snap-fit design parameters",
+    "materials": {
+      "ABS": {"strain_limit": 0.02, "friction": 0.35, "modulus_mpa": 2300},
+      "PC": {"strain_limit": 0.02, "friction": 0.38, "modulus_mpa": 2400},
+      "Nylon_PA66": {"strain_limit": 0.04, "friction": 0.40, "modulus_mpa": 3000},
+      "Nylon_GF30": {"strain_limit": 0.015, "friction": 0.35, "modulus_mpa": 9000},
+      "POM": {"strain_limit": 0.04, "friction": 0.30, "modulus_mpa": 2800}
+    }
+  }
+}
